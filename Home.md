@@ -1,4 +1,4 @@
-## Presentation of the Data Food Consortium project
+[test](https://github.com/datafoodconsortium/dfc-prototype-V3/wiki/Home)## Presentation of the Data Food Consortium project
 
 This wiki is made to help you understanding the DFC prototype which is a concrete implementation of the standard define by the Data Food Consortium.
 
@@ -11,7 +11,7 @@ If you want to access more information about how we build the Data Food Consorti
 
 It will help you to understand:
 
-- What is the technical stack used in the DFC prototype
+- [What is the technical stack used in the DFC prototype](Technical_Stack)
 
 - How to install an instance locally
 
