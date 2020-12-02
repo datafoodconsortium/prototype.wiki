@@ -11,7 +11,7 @@ If you want to access more information about how we build the Data Food Consorti
 
 It will help you to understand:
 
-- [What is the technical stack used in the DFC prototype](Technical Stack)
+- [What is the technical stack used in the DFC prototype](Technical-Stack)
 
 - [How to install an instance locally](Installation)
 
