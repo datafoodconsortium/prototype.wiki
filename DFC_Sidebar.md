@@ -1,4 +1,4 @@
-[Home Page](Home-Page)
+[Home Page](Home)
 
 [Technical Stack](Technical-Stack)
 
