@@ -1,6 +1,6 @@
-[Home Page](Home Page)
+[Home Page](Home-Page)
 
-[Technical Stack](Technical Stack)
+[Technical Stack](Technical-Stack)
 
 [Installation](Installation)
 
