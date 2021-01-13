@@ -1,5 +1,0 @@
-Codebase:
-NodeJS
-Libs: ...
-
-Database:
