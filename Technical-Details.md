@@ -9,9 +9,11 @@ The application is actually divided in 4 parts or services which are interacting
 * Based on [NodeJS](https://nodejs.org) and then written in [Javascript](https://developer.mozilla.org/en-US/docs/Web/JavaScript).
 
 ## dfc-app service 
-* It deals with the business logic of the application, with an API allowing users to read and write data into the SPARQL server. 
+* It deals with the business logic of the application, with an API allowing users to read and write data into the SPARQL server.
+* Authentication is also managed at this step.
 * Based on NodeJS and then written in Javascript.
 
 ## dfc-ui service
-* It serves the different web components used to display the the User Interface. 
+* It serves the different web components used to display the the User Interface.
+* It is the seervice to call to access the Web interface.
 * Based on NodeJS and then written in Javascript.
