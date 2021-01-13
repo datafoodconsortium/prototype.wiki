@@ -1,15 +1,9 @@
 [Home Page](Home)
 
-[Technical Stack](Technical-Stack)
+[Technical Details](Technical-Details)
 
 [Installation](Installation)
 
 [Utilisation](Utilisation)
 
 [Integration](Integration)
-
-Expected API Format
-* version 1.4
-* version 1.3
-* version 1.2
-* version 1.1
