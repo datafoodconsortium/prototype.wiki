@@ -26,7 +26,7 @@ docker-compose up --build
 4. Access the Web application from https://localhost:8090 url
 
 
-## Configuration
+### Configuration
 
-Extra setup
+(todo: extra configuration file setup)
 
