@@ -16,7 +16,7 @@ git clone git@github.com:datafoodconsortium/dfc-prototype-V3.git
 2. Go to the app directory
 ```
 cd dfc-prototype-V3.git
-``
+```
 
 3. Call Docker Composer
 ```
