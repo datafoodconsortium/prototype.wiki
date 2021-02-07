@@ -1,5 +1,19 @@
 ## Local installation
 
+### Make shortcuts
+
+There is a `Makefile` at the root of the project to help you installing and running the application easily.
+
+## to run
+make start
+
+## to stop
+make stop
+
+## to log
+make log
+
+
 ### Docker setup
 
 The project is using Docker to manage the installation of the 4 services we mentioned in the previous part.
@@ -28,5 +42,9 @@ docker-compose up --build
 
 ### Configuration
 
-(todo: extra configuration file setup)
+There is a general configuration file hosted externally to the project. 
+You can find it there: https://simonlouvet.github.io/config-private/DFC-Proto/config.json.
+It will help to set some required static data and also the endpoints (sources) of connected platforms.
+
+
 
