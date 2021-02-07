@@ -42,8 +42,10 @@ docker-compose up --build
 
 ### Configuration
 
-There is a general configuration file hosted externally to the project. 
+There is a general configuration file hosted externally to the project.
+
 You can find it there: https://simonlouvet.github.io/config-private/DFC-Proto/config.json.
+
 It will help to set some required static data and also the endpoints (sources) of connected platforms.
 
 
