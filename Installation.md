@@ -4,13 +4,13 @@
 
 There is a `Makefile` at the root of the project to help you installing and running the application easily.
 
-## to run
+#### to run
 make start
 
-## to stop
+#### to stop
 make stop
 
-## to log
+#### to log
 make log
 
 
