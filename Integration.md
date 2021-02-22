@@ -20,7 +20,9 @@ The Access Token will be sent through a HTTP Header `Authorization: Bearer herei
 
 Actually the Access Token is formatted as JSON Web Tokens standard (https://jwt.io/introduction/) and then composed of 3 parts separated by dots: The Header, the Payload and the Signature. These 3 parts are encoded using Base64url method.
 
-It is important to verify the signature to be sure the token is coming form the Authorization server.
+The signature can be controlled thanks to a public key that you can find [her](https://simonlouvet.github.io/config-private/DFC-Proto/config.json).
+
+It is very important to verify the signature to be sure the token is coming form the Authorization server.
 
 
 ## Link the users between your application and the DFC application
@@ -67,5 +69,6 @@ The data structure can be found inside the ontolgy, but let's show you an exampl
 
 # 3. On DFC Configuration side
 
-Your Application details (name, endpoints, version) needs to be integrated to the DFC Prototype configuration.
+Your Application details (name, endpoints, version) needs to be integrated to the DFC Prototype configuration. The file is reachable [here](https://simonlouvet.github.io/config-private/DFC-Proto/config.json) and you should ask to a DFC Adminsitrator to add your Application details.
+
 Then you can test it on http://185.25.192.252.
