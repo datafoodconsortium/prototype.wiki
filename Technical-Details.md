@@ -17,3 +17,5 @@ The application is actually divided in 4 parts or services which are interacting
 * It serves the different web components used to display the the User Interface.
 * It is the seervice to call to access the Web interface.
 * Based on NodeJS and then written in Javascript.
+
+You can also find technical details [here](http://static.datafoodconsortium.org/).
