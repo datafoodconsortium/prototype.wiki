@@ -48,7 +48,9 @@ The endpoint format has to follow REST format basically.
 
 The data structure can be found inside the ontolgy, but let's show you an example for better oversight:
 
-`{"@context":{"DFC":"http://datafoodconsortium.org/ontologies/DFC_FullModel.owl#","@base":"https://my-app.com/api/dfc/v1/"},"@id":"/entreprise/13616/catalog","DFC:supplies":[{"DFC:description":"DFC-Oeufs 12 pièces","DFC:quantity":12,"@id":"/suppliedProduct/item21345","DFC:hasUnit":{"@id":"/unit/Piece"}},{"DFC:description":"DFC-Oeufs 6 pièces","DFC:quantity":6,"@id":"/suppliedProduct/item21344","DFC:hasUnit":{"@id":"/unit/Piece"}},{"DFC:description":"DFC-Paniers de légumes 12 Kg.","DFC:quantity":12,"@id":"/suppliedProduct/item21347","DFC:hasUnit":{"@id":"/unit/Kilogram"}},{"DFC:description":"DFC-Paniers de légumes 5 Kg.","DFC:quantity":5,"@id":"/suppliedProduct/item21346","DFC:hasUnit":{"@id":"/unit/Kilogram"}}],"@type":"DFC:Entreprise"}`
+<pre>
+{"@context":{"DFC":"http://datafoodconsortium.org/ontologies/DFC_FullModel.owl#","@base":"https://my-app.com/api/dfc/v1/"},"@id":"/entreprise/13616/catalog","DFC:supplies":[{"DFC:description":"DFC-Oeufs 12 pièces","DFC:quantity":12,"@id":"/suppliedProduct/item21345","DFC:hasUnit":{"@id":"/unit/Piece"}},{"DFC:description":"DFC-Oeufs 6 pièces","DFC:quantity":6,"@id":"/suppliedProduct/item21344","DFC:hasUnit":{"@id":"/unit/Piece"}},{"DFC:description":"DFC-Paniers de légumes 12 Kg.","DFC:quantity":12,"@id":"/suppliedProduct/item21347","DFC:hasUnit":{"@id":"/unit/Kilogram"}},{"DFC:description":"DFC-Paniers de légumes 5 Kg.","DFC:quantity":5,"@id":"/suppliedProduct/item21346","DFC:hasUnit":{"@id":"/unit/Kilogram"}}],"@type":"DFC:Entreprise"}
+</pre>
 
 ### Add an entry
 
