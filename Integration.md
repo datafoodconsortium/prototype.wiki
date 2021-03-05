@@ -15,12 +15,12 @@ The objective is then to create an account on this Authorization server and get 
 
 ## Authorize the API calls
 
-The DFC Prototype is call your application with the Access Token provided in the step 1. You need to use this token in order to authenticate the request and also to link it with the user inside your application.
+The DFC Prototype is calling your application with the Access Token provided in the step 1. You need to use this token in order to authenticate the request and also to link it with the user inside your application.
 The Access Token will be sent through a HTTP Header `Authorization: Bearer hereisthetoken123`.
 
 Actually the Access Token is formatted as JSON Web Tokens standard (https://jwt.io/introduction/) and then composed of 3 parts separated by dots: The Header, the Payload and the Signature. These 3 parts are encoded using Base64url method.
 
-The signature can be controlled thanks to a public key that you can find [her](https://simonlouvet.github.io/config-private/DFC-Proto/config.json).
+The signature can be controlled thanks to a public key that you can find [here](https://simonlouvet.github.io/config-private/DFC-Proto/config.json).
 
 It is very important to verify the signature to be sure the token is coming form the Authorization server.
 
@@ -36,7 +36,7 @@ You can eventually save this email is a specific database field in your database
 
 ## Data Format
 
-DFC protoype is based on Web Semantic principle and follows an ontology in order to define and structure his Data Model. You can find more details about it here, https://github.com/datafoodconsortium/ontology. 
+DFC protoype is based on Web Semantic principle and follows an ontology in order to define and structure its Data Model. You can find more details about it here, https://github.com/datafoodconsortium/ontology. 
 The data format has to follow the JSON-LD standard (https://json-ld.org/).
 
 
@@ -48,10 +48,43 @@ You need to provide an endpoint that will display the different elements of your
 
 The endpoint format has to follow REST format basically.
 
-The data structure can be found inside the ontolgy, but let's show you an example for better oversight:
+The data structure can be found inside the ontology, but let's show you an example for better oversight:
 
 ```json
-{"@context":{"DFC":"http://datafoodconsortium.org/ontologies/DFC_FullModel.owl#","@base":"https://my-app.com/api/dfc/v1/"},"@id":"/entreprise/13616/catalog","DFC:supplies":[{"DFC:description":"DFC-Oeufs 12 pièces","DFC:quantity":12,"@id":"/suppliedProduct/item21345","DFC:hasUnit":{"@id":"/unit/Piece"}},{"DFC:description":"DFC-Oeufs 6 pièces","DFC:quantity":6,"@id":"/suppliedProduct/item21344","DFC:hasUnit":{"@id":"/unit/Piece"}},{"DFC:description":"DFC-Paniers de légumes 12 Kg.","DFC:quantity":12,"@id":"/suppliedProduct/item21347","DFC:hasUnit":{"@id":"/unit/Kilogram"}},{"DFC:description":"DFC-Paniers de légumes 5 Kg.","DFC:quantity":5,"@id":"/suppliedProduct/item21346","DFC:hasUnit":{"@id":"/unit/Kilogram"}}],"@type":"DFC:Entreprise"}
+{
+"@context":{
+  "DFC":"http://datafoodconsortium.org/ontologies/DFC_FullModel.owl#",
+  "@base":"https://my-app.com/api/dfc/v1/"
+},
+"@id":"/entreprise/13616/catalog",
+"DFC:supplies":[
+  {
+    "DFC:description":"DFC-Oeufs 12 pièces",
+    "DFC:quantity":12,
+    "@id":"/suppliedProduct/item21345",
+    "DFC:hasUnit":{"@id":"/unit/Piece"}
+  },
+  {
+    "DFC:description":"DFC-Oeufs 6 pièces",
+    "DFC:quantity":6,
+    "@id":"/suppliedProduct/item21344",
+    "DFC:hasUnit":{"@id":"/unit/Piece"}
+  },
+  {
+    "DFC:description":"DFC-Paniers de légumes 12 Kg.",
+    "DFC:quantity":12,
+    "@id":"/suppliedProduct/item21347",
+    "DFC:hasUnit":{"@id":"/unit/Kilogram"}
+  },
+  {
+    "DFC:description":"DFC-Paniers de légumes 5 Kg.",
+    "DFC:quantity":5,
+    "@id":"/suppliedProduct/item21346",
+    "DFC:hasUnit":{"@id":"/unit/Kilogram"}
+  }
+],
+"@type":"DFC:Entreprise"
+}
 ```
 
 ### Add an entry
@@ -69,6 +102,6 @@ The data structure can be found inside the ontolgy, but let's show you an exampl
 
 # 3. On DFC Configuration side
 
-Your Application details (name, endpoints, version) needs to be integrated to the DFC Prototype configuration. The file is reachable [here](https://simonlouvet.github.io/config-private/DFC-Proto/config.json) and you should ask to a DFC Adminsitrator to add your Application details.
+Your Application details (name, endpoints, version) needs to be integrated to the DFC Prototype configuration. The file is reachable [here](https://simonlouvet.github.io/config-private/DFC-Proto/config.json) and you should ask to a DFC Administrator to add your Application details.
 
 Then you can test it on http://185.25.192.252.
