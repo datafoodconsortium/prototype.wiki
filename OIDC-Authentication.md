@@ -1,5 +1,3 @@
-# 1 - OIDC Authentication
-
 ## Create an account on the Authentication server
 
 DFC prototype is using OIDC protocol to deal with authentication. The Authentication server is external and hosted here: https://login.lescommuns.org/auth/realms/master/protocol/openid-connect/auth?client_id=4461746120466f6f6420436f6e736f727469756d&scope=openid&response_type=code&redirect_uri=http%3A%2F%2F185.25.192.252%3A8080%2Flogin%2Fauth%2Fcb&state=Sit1yrILNQx5oOm49n7Lo0GA52DNYwmS-gbeKYLtTsw&session=false.
