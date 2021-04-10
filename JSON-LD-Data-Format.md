@@ -2,6 +2,8 @@ DFC protoype is based on Web Semantic principle and follows an ontology in order
 The data format has to follow the JSON-LD standard (https://json-ld.org/).
 We provide you data frame for the different APIs we are supporting.
 
+You can also find examples of data format on your gitbook, https://datafoodconsortium.gitbook.io/dfc-standard-documentation/appendixes/practical-examples.
+
 ## Catalog Manipulation
 
 ### List all entries
