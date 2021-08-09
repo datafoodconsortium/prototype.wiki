@@ -14,7 +14,8 @@ Actually the Access Token is formatted as JSON Web Tokens standard (https://jwt.
 The signature can be controlled thanks to a public key that you can find [here](https://simonlouvet.github.io/config-private/DFC-Proto/config.json) (OIDC > lesCommuns > public_key).
 
 It is very important to verify the signature to be sure the token is coming form the Authorization server. To verify the signature, use the openSSL `verify` function or use a JWT library that will do the work you you.
-Nowadays, OIDC libs can handle this token verification automatically by checking the Public key directly on the OIDC server. This method often refers as JWKS one and you have the JWKS uri for LesCommuns OIDC server here: Thhttps://login.lescommuns.org/auth/realms/master/protocol/openid-connect/certs.
+
+Nowadays, OIDC libs can handle this token verification automatically by checking the Public key directly on the OIDC server. This method often refers as JWKS one and you have the JWKS uri for LesCommuns OIDC server here: https://login.lescommuns.org/auth/realms/master/protocol/openid-connect/certs.
 
 Use https://jwt.io/ to play with JWT token. Tools like Insomnia or Postman can help you during the token implementation process to send and debug HTTP requests.
 
