@@ -11,7 +11,7 @@ The Access Token will be sent through a HTTP Header `Authorization: Bearer herei
 
 Actually the Access Token is formatted as JSON Web Tokens standard (https://jwt.io/introduction/) and then composed of 3 parts separated by dots: The Header, the Payload and the Signature. These 3 parts are encoded using Base64url method. The Algorithm used is `RS256`. The token is not encrypted. So the header sent to your platform will look like `Authorization: JWT hereisthetoken123`.
 
-The signature can be controlled thanks to a public key that you can find [here](https://login.lescommuns.org/auth/realms/data-food-consortium/) (inside the `public_key` field).
+The signature can be controlled thanks to a public key that you can find [here](https://login.lescommuns.org/auth/realms/data-food-consortium/) (inside the `public_key` field). Doing so, you would probably have to surround the key manually with its type headers (`-----BEGIN PUBLIC KEY-----` and `-----END PUBLIC KEY-----`).
 
 It is very important to verify the signature to be sure the token is coming form the Authorization server. To verify the signature, use the openSSL `verify` function or use a JWT library that will do the work you you.
 
