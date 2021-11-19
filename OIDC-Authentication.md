@@ -1,6 +1,8 @@
 ## Create an account on the Authentication server
 
-DFC prototype is using OIDC protocol to deal with authentication. The Authentication server is external and hosted here: https://login.lescommuns.org/auth/realms/master/protocol/openid-connect/auth?client_id=4461746120466f6f6420436f6e736f727469756d&scope=openid&response_type=code&redirect_uri=http%3A%2F%2F185.25.192.252%3A8080%2Flogin%2Fauth%2Fcb&state=Sit1yrILNQx5oOm49n7Lo0GA52DNYwmS-gbeKYLtTsw&session=false.
+DFC prototype is using OIDC protocol to deal with authentication. The Authentication server is external and hosted here: 
+https://login.lescommuns.org/auth/realms/data-food-consortium. It is using a dedicated Realm for Data Food Consortium project.
+
 The objective is then to create an account on this Authentication server and get the Access token that will help to link the Provider between both platforms.
 
 
@@ -11,11 +13,12 @@ The Access Token will be sent through a HTTP Header `Authorization: Bearer herei
 
 Actually the Access Token is formatted as JSON Web Tokens standard (https://jwt.io/introduction/) and then composed of 3 parts separated by dots: The Header, the Payload and the Signature. These 3 parts are encoded using Base64url method. The Algorithm used is `RS256`. The token is not encrypted. So the header sent to your platform will look like `Authorization: JWT hereisthetoken123`.
 
-The signature can be controlled thanks to a public key that you can find [here](https://login.lescommuns.org/auth/realms/data-food-consortium/) (inside the `public_key` field). Doing so, you would probably have to surround the key manually with its type headers (`-----BEGIN PUBLIC KEY-----` and `-----END PUBLIC KEY-----`).
-
 It is very important to verify the signature to be sure the token is coming form the Authorization server. To verify the signature, use the openSSL `verify` function or use a JWT library that will do the work you you.
 
-Nowadays, OIDC libs can handle this token verification automatically by checking the Public key directly on the OIDC server. This method often refers as JWKS one and you have the JWKS uri for LesCommuns OIDC server here: https://login.lescommuns.org/auth/realms/master/protocol/openid-connect/certs.
+The signature can be controlled thanks to a public key that you can find [here](https://login.lescommuns.org/auth/realms/data-food-consortium/) (inside the `public_key` field). Doing so, you would probably have to surround the key manually with its type headers (`-----BEGIN PUBLIC KEY-----` and `-----END PUBLIC KEY-----`). Sometimes, depending of your library, you even need to respect the .pem format by adding break line mentions in the headers (`-----BEGIN PUBLIC KEY-----\n` and `\n-----END PUBLIC KEY-----`).
+
+Nowadays, OIDC libs can handle this token verification automatically by checking the Public key directly on the OIDC server. This method often refers as JWKS one and you have the JWKS uri for LesCommuns OIDC server here: https://login.lescommuns.org/auth/realms/data-food-consortium/protocol/openid-connect/certs.
+And even for more automation, the Discovery url for the Data Food Consoritum Realm is: https://login.lescommuns.org/auth/realms/data-food-consortium/.well-known/openid-configuration.
 
 Use https://jwt.io/ to play with JWT token. Tools like Insomnia or Postman can help you during the token implementation process to send and debug HTTP requests.
 
