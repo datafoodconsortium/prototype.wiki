@@ -18,13 +18,13 @@ make log
 
 The project is using Docker to manage the installation of the 4 services we mentioned in the previous part.
 
-They are configured thanks to [Docker Composer](https://hub.docker.com/_/composer).
+They are configured thanks to docker-compose.
 
 It is then really easy to setup the prototype locally, you just need to
 
 1. Get the code from our Github respository
 ```
-git clone git@github.com:datafoodconsortium/dfc-prototype-V3.git
+git clone git@github.com:datafoodconsortium/prototype.git
 ```
 
 2. Go to the app directory
